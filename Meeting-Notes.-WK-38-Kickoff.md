@@ -10,5 +10,11 @@ Welcome to the MLlearn wiki!
 ### Jupyter 
 ### Visual Code
 ### GitHub
-### (what for Data ?) 
+### (what for Data ?) Keep original set local for now
 ### (What for Notes ) Over use Jupyter
+
+## Getting Started:
+####  Learning curve with PyTorch.
+####  Dad needs "A" Graphics Card
+####  Recreate the classification results from Martin's PyTorch
+#### 
