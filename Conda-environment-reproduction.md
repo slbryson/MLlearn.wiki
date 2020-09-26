@@ -1,10 +1,12 @@
 [Conda instructions for building identical environments](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#building-identical-conda-environments)
 > name: hasy
+>
 > channels:
 >   - pytorch
 >   - conda-forge
 >   - anaconda
 >   - defaults
+>
 > dependencies:
 >   - astroid=2.4.2=py37_0
 >   - blas=1.0=mkl
