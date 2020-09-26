@@ -1,3 +1,4 @@
+[Conda instructions for building identical environments](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#building-identical-conda-environments)
 > name: hasy
 > channels:
 >   - pytorch
@@ -70,5 +71,3 @@
 >   - zlib=1.2.11=h62dcd97_4
 >   - zstd=1.4.4=ha9fde0e_3
 > prefix: C:\Users\kevin\miniconda3\envs\hasy
-
-[Conda instructions for building identical environments](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#building-identical-conda-environments)
