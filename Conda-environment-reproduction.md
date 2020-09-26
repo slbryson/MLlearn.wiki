@@ -72,4 +72,5 @@
 >   - xz=5.2.5=h62dcd97_0
 >   - zlib=1.2.11=h62dcd97_4
 >   - zstd=1.4.4=ha9fde0e_3
+>
 > prefix: C:\Users\kevin\miniconda3\envs\hasy
