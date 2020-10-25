@@ -1,8 +1,11 @@
 	1. Objectives:
 		a. Implement an MVP
-			i. Develop architecture
-		b. Optimize the current set.
-			i. Look into hyper parameter tuning with ray tune  https://pytorch.org/tutorials/beginner/hyperparameter_tuning_tutorial.html#hyperparameter-tuning-with-ray-tune
+			i. Develop architecture for Handwriting Recognition Engine and Dextify like frontend
+		b. Optimize the current Learning set.
+			i. Look into hyper parameter tuning with ray tune
+      A way to handle the folds and which learning set to input
+      
+https://pytorch.org/tutorials/beginner/hyperparameter_tuning_tutorial.html#hyperparameter-tuning-with-ray-tune
 			ii. Build a retention method for saving and reusing training parameters
 			iii. Allow for programmable network structures / definitions
 			iv. Merge flask branch into the main
